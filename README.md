@@ -1,5 +1,10 @@
 # Emberdeep Delve — a roguelike deckbuilder
 
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/samidyt/best-roguelike-deckbuilder-game-20261212-1600-makefun/rank.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/samidyt/best-roguelike-deckbuilder-game-20261212-1600-makefun/reward.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600)
+
+
 An original roguelike deckbuilder that runs in a desktop browser from static
 files, with no network requests. Built for the make.fun bounty
 **"Make the best roguelike deckbuilder game"**
